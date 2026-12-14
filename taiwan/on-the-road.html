@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="zh-TW" class="scroll-smooth">
 <head>
   <meta charset="UTF-8">
@@ -568,6 +568,80 @@
     </div>
   </footer>
 
+  <!-- ==================== VIDEO MODAL (補充影音播放視窗) ==================== -->
+  <div id="videoModal" class="fixed inset-0 z-50 hidden flex items-center justify-center bg-black/80 backdrop-blur-sm p-4">
+    <div class="bg-slate-900 border border-slate-700 rounded-2xl w-full max-w-3xl overflow-hidden shadow-2xl relative flex flex-col">
+      <!-- Modal Header -->
+      <div class="px-5 py-3.5 border-b border-slate-800 flex items-center justify-between bg-slate-950/80">
+        <div class="flex items-center gap-2.5 min-w-0">
+          <span class="w-7 h-7 rounded-lg bg-rose-600 text-white flex items-center justify-center text-xs shadow-xs shrink-0">
+            <i class="fa-brands fa-youtube"></i>
+          </span>
+          <h3 id="videoModalTitle" class="text-sm sm:text-base font-serif font-bold text-white tracking-wide truncate">2019總統府音樂會 | 晚安台灣</h3>
+          <span class="text-[10px] px-2 py-0.5 rounded-full bg-rose-500/20 text-rose-300 border border-rose-500/30 shrink-0 hidden sm:inline">LIVE 影音補充</span>
+        </div>
+        <div class="flex items-center gap-2 shrink-0">
+          <a id="videoModalExternalLink" href="https://youtu.be/hIrght9sVHg?si=h6otAk9W8IxhUpl7" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded-lg text-xs bg-white/10 hover:bg-white/20 text-slate-300 hover:text-white transition-colors flex items-center gap-1.5" title="在 YouTube 新分頁開啟原片">
+            <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+            <span class="hidden sm:inline">YouTube 原片</span>
+          </a>
+          <button onclick="closeVideoModal()" class="w-8 h-8 rounded-lg bg-white/10 hover:bg-rose-600 text-slate-400 hover:text-white transition-all flex items-center justify-center cursor-pointer active:scale-95" title="關閉視窗 (亦可按 Esc)">
+            <i class="fa-solid fa-xmark text-sm"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Modal Body: YouTube Responsive Player with file:// Fallback (解決錯誤 153) -->
+      <div class="w-full aspect-video bg-slate-950 relative flex items-center justify-center overflow-hidden">
+        <!-- 網站環境內嵌播放器 (http/https 伺服器或 GitHub Pages) -->
+        <div id="videoIframeWrapper" class="w-full h-full hidden">
+          <iframe id="videoModalIframe" class="w-full h-full" src="" title="2019總統府音樂會 | 晚安台灣" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+
+        <!-- 本機環境專屬播放卡片 (file:// 協定時自動切換，完美避開 YouTube 限制與錯誤 153) -->
+        <div id="videoLocalCard" class="w-full h-full relative flex flex-col items-center justify-center text-center p-5 sm:p-8 bg-cover bg-center select-none" style="background-image: linear-gradient(to top, rgba(15, 23, 42, 0.94), rgba(15, 23, 42, 0.78)), url('https://i.ytimg.com/vi/hIrght9sVHg/hqdefault.jpg');">
+          <div class="relative z-10 max-w-md mx-auto flex flex-col items-center">
+            <!-- 醒目圓形播放鍵 -->
+            <a href="https://youtu.be/hIrght9sVHg?si=h6otAk9W8IxhUpl7" target="_blank" rel="noopener noreferrer" class="group relative flex items-center justify-center w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-rose-600 hover:bg-rose-500 text-white shadow-xl shadow-rose-600/40 transition-all transform hover:scale-110 mb-3 sm:mb-4 cursor-pointer" title="點擊在 YouTube 官方開啟播放">
+              <span class="absolute inset-0 rounded-full bg-rose-500 animate-ping opacity-25"></span>
+              <i class="fa-solid fa-play text-xl sm:text-2xl ml-1 text-white"></i>
+            </a>
+            
+            <h4 class="text-white text-base sm:text-lg font-bold font-serif mb-1 tracking-wide">2019總統府音樂會 | 晚安台灣</h4>
+            <p class="text-slate-300 text-xs mb-3.5">滅火器樂團・總統府凱道現場 LIVE 演出實況</p>
+
+            <a href="https://youtu.be/hIrght9sVHg?si=h6otAk9W8IxhUpl7" target="_blank" rel="noopener noreferrer" class="px-5 py-2 rounded-xl bg-gradient-to-r from-rose-600 to-amber-600 hover:from-rose-500 hover:to-amber-500 text-white font-bold text-xs sm:text-sm shadow-md flex items-center gap-2 transition-transform hover:scale-105 mb-3">
+              <i class="fa-brands fa-youtube text-base sm:text-lg"></i>
+              <span>前往 YouTube 觀賞完整高畫質原片 ↗</span>
+            </a>
+
+            <!-- 智慧提示與錯誤 153 成因說明 -->
+            <div class="p-2.5 sm:p-3 rounded-xl bg-slate-900/90 border border-slate-700/80 text-[11px] text-slate-300 text-left leading-relaxed shadow-inner">
+              <div class="flex items-center gap-1.5 text-amber-400 font-bold mb-1">
+                <i class="fa-solid fa-circle-info"></i>
+                <span>本機瀏覽模式提示（file:// 協定）</span>
+              </div>
+              <p>由於 YouTube 官方安全性原則，直接從電腦檔案（<code>file://</code>）開啟時會拒絕發送來源標頭（即跳出「錯誤 153」）。點擊上方按鈕即可順暢觀看！未來專案上傳至 GitHub Pages 或網站伺服器（<code>https://</code>）後，便會自動於視窗內直接流暢播放。</p>
+            </div>
+            
+            <button type="button" onclick="forceLoadIframe('hIrght9sVHg')" class="mt-2 text-[10px] text-slate-400 hover:text-amber-300 underline cursor-pointer transition-colors">
+              仍想嘗試在此視窗強制載入內嵌播放器？
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Modal Footer -->
+      <div class="px-5 py-3 bg-slate-950 text-xs text-slate-400 flex items-center justify-between border-t border-slate-800">
+        <div class="flex items-center gap-2">
+          <i class="fa-solid fa-circle-info text-emerald-500"></i>
+          <span>2019 總統府音樂會現場實況・滅火器樂團〈晚安台灣〉</span>
+        </div>
+        <button onclick="closeVideoModal()" class="px-3 py-1 rounded-md bg-slate-800 hover:bg-slate-700 text-slate-200 transition-colors cursor-pointer text-xs">關閉</button>
+      </div>
+    </div>
+  </div>
+
   <!-- Invisible Audio Element -->
   <audio id="audioPlayer" preload="auto"></audio>
 
@@ -630,12 +704,12 @@
       }).join('');
     }
 
-    // Render Quick Switch Checklist Menu
+    // Render Quick Switch Checklist Menu (含晚安台灣・2019總統府音樂會 MV 補充影片)
     function renderSongListMenu() {
       const container = document.getElementById('songListMenu');
       if (!container) return;
 
-      container.innerHTML = songsData.map((song, idx) => {
+      const songsHtml = songsData.map((song, idx) => {
         const isCurrent = idx === currentSongIndex;
         const isCurrentPlaying = isCurrent && isPlaying;
         return `
@@ -660,6 +734,41 @@
           </div>
         `;
       }).join('');
+
+      // Supplemental MV Video Item in Playlist (晚安台灣・2019總統府音樂會)
+      const supplementHtml = `
+        <div class="mt-3 pt-3 border-t border-slate-200">
+          <div class="text-[11px] font-bold text-emerald-800 mb-1.5 flex items-center justify-between">
+            <span class="flex items-center gap-1.5">
+              <i class="fa-brands fa-youtube text-rose-600"></i>
+              <span>晚安台灣・MV 影音補充</span>
+            </span>
+            <span class="text-[10px] px-1.5 py-0.5 rounded bg-rose-50 text-rose-700 border border-rose-200 font-normal">總統府音樂會</span>
+          </div>
+          <div onclick="openVideoModal('hIrght9sVHg', '2019總統府音樂會 | 晚安台灣')" class="p-2.5 rounded-xl text-xs flex items-center justify-between transition-all bg-gradient-to-r from-emerald-50/70 to-rose-50/50 hover:from-emerald-100/70 hover:to-rose-100/60 border border-emerald-200/80 hover:border-rose-300 cursor-pointer shadow-2xs group" title="點擊觀賞「2019總統府音樂會 | 晚安台灣」MV 影片">
+            <div class="flex items-center gap-2.5 flex-grow min-w-0">
+              <!-- Dedicated Video Play Circle Button -->
+              <div class="w-7 h-7 rounded-full bg-rose-600 group-hover:bg-rose-700 text-white flex items-center justify-center shrink-0 shadow-xs transition-colors">
+                <i class="fa-solid fa-play ml-0.5 text-[10px]"></i>
+              </div>
+              <div class="min-w-0">
+                <span class="text-xs font-serif font-bold text-slate-800 group-hover:text-rose-900 truncate block">2019總統府音樂會 | 晚安台灣</span>
+                <span class="text-[10px] text-slate-500 flex items-center gap-1 truncate">
+                  <span>滅火器樂團・現場 LIVE 版 MV</span>
+                </span>
+              </div>
+            </div>
+            <div class="flex items-center gap-1 shrink-0 pl-2">
+              <span class="text-[10px] px-2 py-0.5 rounded-md bg-white border border-rose-200 text-rose-700 font-medium group-hover:bg-rose-600 group-hover:text-white transition-all flex items-center gap-1">
+                <i class="fa-solid fa-circle-play text-[9px]"></i>
+                <span>播放</span>
+              </span>
+            </div>
+          </div>
+        </div>
+      `;
+
+      container.innerHTML = songsHtml + supplementHtml;
     }
 
     // Switch Song (default autoPlay is false)
@@ -1508,16 +1617,68 @@ ${emotion}
       }
     }
 
+    // ==================== SUPPLEMENTAL VIDEO MODAL (解決錯誤 153) ====================
+    function openVideoModal(ytId, title) {
+      if (isPlaying) {
+        pauseMedia();
+      }
+      const modal = document.getElementById('videoModal');
+      const titleEl = document.getElementById('videoModalTitle');
+      const iframeWrapper = document.getElementById('videoIframeWrapper');
+      const localCard = document.getElementById('videoLocalCard');
+      const iframe = document.getElementById('videoModalIframe');
+
+      if (titleEl) titleEl.textContent = title;
+
+      const isLocalFile = window.location.protocol === 'file:';
+      if (isLocalFile) {
+        if (iframeWrapper) iframeWrapper.classList.add('hidden');
+        if (localCard) localCard.classList.remove('hidden');
+        if (iframe) iframe.src = '';
+      } else {
+        if (localCard) localCard.classList.add('hidden');
+        if (iframeWrapper) iframeWrapper.classList.remove('hidden');
+        if (iframe) {
+          iframe.src = `https://www.youtube-nocookie.com/embed/${ytId}?autoplay=1&rel=0`;
+        }
+      }
+
+      if (modal) modal.classList.remove('hidden');
+    }
+
+    function forceLoadIframe(ytId) {
+      const iframeWrapper = document.getElementById('videoIframeWrapper');
+      const localCard = document.getElementById('videoLocalCard');
+      const iframe = document.getElementById('videoModalIframe');
+      if (localCard) localCard.classList.add('hidden');
+      if (iframeWrapper) iframeWrapper.classList.remove('hidden');
+      if (iframe) {
+        iframe.src = `https://www.youtube-nocookie.com/embed/${ytId}?autoplay=1&rel=0`;
+      }
+    }
+
+    function closeVideoModal() {
+      const modal = document.getElementById('videoModal');
+      const iframe = document.getElementById('videoModalIframe');
+      if (iframe) iframe.src = '';
+      if (modal) modal.classList.add('hidden');
+    }
+
     window.addEventListener('click', function(e) {
       const wsModal = document.getElementById('worksheetModal');
       if (e.target === wsModal) {
         closeWorksheetModal();
+      }
+      const vModal = document.getElementById('videoModal');
+      if (e.target === vModal) {
+        closeVideoModal();
       }
     });
 
     window.addEventListener('keydown', function(e) {
       if (e.key === 'Escape') {
         closeWorksheetModal();
+        closeVideoModal();
       }
     });
   </script>
