@@ -1,5 +1,1250 @@
 [
   {
+    "id": "tour-taiwan",
+    "title": "遊臺灣",
+    "artist": "曹雅雯 V.S 陳亞蘭",
+    "lyricist": "武雄",
+    "composer": "張三、曹雅雯",
+    "year": "2022-05",
+    "album": "《嘉慶君遊臺灣》電視劇片尾曲",
+    "tag": "台語雙軌・港都腔口美食",
+    "order": "第一曲",
+    "sheet": "學習單 第一回",
+    "audio": "media/tour-taiwan.mp3",
+    "video": "media/tour-taiwan.mp4",
+    "bgGradient": "from-rose-500 via-amber-500 to-orange-600",
+    "lightBg": "bg-rose-50/70 border-rose-200",
+    "intro": "台視六十週年歌仔戲大戲《陳亞蘭歌仔戲－嘉慶君遊臺灣》片尾曲。由金曲作詞人武雄填詞、張三與金曲歌后曹雅雯共同譜曲，並由曹雅雯與金鐘視帝陳亞蘭跨界對唱。全曲以活潑輕快的台語節奏與 30 秒超強美食快嘴 Rap，串聯臺灣古稱「大員」、東西南北中大小十座港口、全臺各地逗趣台語腔口，以及琳瑯滿目的夜市與廟口古早味小吃，唱出最鮮活接地氣的寶島風土人情。",
+    "lyrics": [
+      [
+        {
+          "t": "<span class=\"px-1.5 py-0.5 rounded bg-emerald-100 text-emerald-800 text-[11px] font-bold inline-flex items-center justify-center mr-1.5 select-none font-sans\">地名巡禮</span>我們寶島古時候叫做「大員」 ",
+          "cls": "font-serif text-slate-800 font-medium inline-flex items-center"
+        },
+        {
+          "t": "[咱寶島古早 是叫做大員]",
+          "cls": "font-serif font-bold text-rose-600 bg-rose-50 border border-rose-300 px-2 py-0.5 rounded shadow-2xs mx-1 inline-block"
+        }
+      ],
+      [
+        {
+          "t": "lán pó-tó kóo-tsá  sī kiò-tsuè Tāi-uân",
+          "lineCls": "lyric-tailo-line text-blue-600 font-sans font-medium text-sm sm:text-base tracking-wider pl-6 sm:pl-7 -mt-0.5 mb-2.5 flex items-center gap-1.5",
+          "cls": "inline-block text-blue-600 font-sans font-medium"
+        }
+      ],
+      [
+        {
+          "t": "<span class=\"text-emerald-500 font-bold mr-1.5 select-none\">•</span>地名的取名有很多種方式 ",
+          "cls": "font-serif text-slate-800 font-medium inline-flex items-center"
+        },
+        {
+          "t": "[地名咧號有真濟款]",
+          "cls": "font-serif font-bold text-rose-600 bg-rose-50 border border-rose-300 px-2 py-0.5 rounded shadow-2xs mx-1 inline-block"
+        }
+      ],
+      [
+        {
+          "t": "tē-miâ leh hō ū tsin tsē khuán",
+          "lineCls": "lyric-tailo-line text-blue-600 font-sans font-medium text-sm sm:text-base tracking-wider pl-6 sm:pl-7 -mt-0.5 mb-2.5 flex items-center gap-1.5",
+          "cls": "inline-block text-blue-600 font-sans font-medium"
+        }
+      ],
+      [
+        {
+          "t": "<span class=\"text-emerald-500 font-bold mr-1.5 select-none\">•</span>風土民情趕快報給你知 ",
+          "cls": "font-serif text-slate-800 font-medium inline-flex items-center"
+        },
+        {
+          "t": "[風土民情緊報你知]",
+          "cls": "font-serif font-bold text-rose-600 bg-rose-50 border border-rose-300 px-2 py-0.5 rounded shadow-2xs mx-1 inline-block"
+        }
+      ],
+      [
+        {
+          "t": "hong-thóo bîn-tsîng kín pò lí tsai",
+          "lineCls": "lyric-tailo-line text-blue-600 font-sans font-medium text-sm sm:text-base tracking-wider pl-6 sm:pl-7 -mt-0.5 mb-2.5 flex items-center gap-1.5",
+          "cls": "inline-block text-blue-600 font-sans font-medium"
+        }
+      ],
+      [
+        {
+          "t": "<span class=\"text-emerald-500 font-bold mr-1.5 select-none\">•</span>南北二路都有流傳 ",
+          "cls": "font-serif text-slate-800 font-medium inline-flex items-center"
+        },
+        {
+          "t": "[南北二路攏有流傳]",
+          "cls": "font-serif font-bold text-rose-600 bg-rose-50 border border-rose-300 px-2 py-0.5 rounded shadow-2xs mx-1 inline-block"
+        }
+      ],
+      [
+        {
+          "t": "lâm-pak jī-lōo lóng ū liû-thuân",
+          "lineCls": "lyric-tailo-line text-blue-600 font-sans font-medium text-sm sm:text-base tracking-wider pl-6 sm:pl-7 -mt-0.5 mb-2.5 flex items-center gap-1.5",
+          "cls": "inline-block text-blue-600 font-sans font-medium"
+        }
+      ],
+      [
+        {
+          "type": "space"
+        }
+      ],
+      [
+        {
+          "t": "<span class=\"px-1.5 py-0.5 rounded bg-sky-100 text-sky-800 text-[11px] font-bold inline-flex items-center justify-center mr-1.5 select-none font-sans\">四方名港</span>東港在屏東盛產海鮮 ",
+          "cls": "font-serif text-slate-800 font-medium inline-flex items-center"
+        },
+        {
+          "t": "[東港佇屏東出海產]",
+          "cls": "font-serif font-bold text-rose-600 bg-rose-50 border border-rose-300 px-2 py-0.5 rounded shadow-2xs mx-1 inline-block"
+        }
+      ],
+      [
+        {
+          "t": "Tang-káng tī Pîn-tong tshut hái-sán",
+          "lineCls": "lyric-tailo-line text-blue-600 font-sans font-medium text-sm sm:text-base tracking-wider pl-6 sm:pl-7 -mt-0.5 mb-2.5 flex items-center gap-1.5",
+          "cls": "inline-block text-blue-600 font-sans font-medium"
+        }
+      ],
+      [
+        {
+          "t": "<span class=\"text-emerald-500 font-bold mr-1.5 select-none\">•</span>西港在臺南有清蒸肉圓 ",
+          "cls": "font-serif text-slate-800 font-medium inline-flex items-center"
+        },
+        {
+          "t": "[西港臺南有炊肉圓]",
+          "cls": "font-serif font-bold text-rose-600 bg-rose-50 border border-rose-300 px-2 py-0.5 rounded shadow-2xs mx-1 inline-block"
+        }
+      ],
+      [
+        {
+          "t": "Sai-káng Tâi-lâm ū tshue-bah-uân",
+          "lineCls": "lyric-tailo-line text-blue-600 font-sans font-medium text-sm sm:text-base tracking-wider pl-6 sm:pl-7 -mt-0.5 mb-2.5 flex items-center gap-1.5",
+          "cls": "inline-block text-blue-600 font-sans font-medium"
+        }
+      ],
+      [
+        {
+          "t": "<span class=\"text-emerald-500 font-bold mr-1.5 select-none\">•</span>南港其實是在臺北 ",
+          "cls": "font-serif text-slate-800 font-medium inline-flex items-center"
+        },
+        {
+          "t": "[南港其實是佇臺北]",
+          "cls": "font-serif font-bold text-rose-600 bg-rose-50 border border-rose-300 px-2 py-0.5 rounded shadow-2xs mx-1 inline-block"
+        }
+      ],
+      [
+        {
+          "t": "Lâm-káng kî-si̍t sī tī Tâi-pak",
+          "lineCls": "lyric-tailo-line text-blue-600 font-sans font-medium text-sm sm:text-base tracking-wider pl-6 sm:pl-7 -mt-0.5 mb-2.5 flex items-center gap-1.5",
+          "cls": "inline-block text-blue-600 font-sans font-medium"
+        }
+      ],
+      [
+        {
+          "t": "<span class=\"text-emerald-500 font-bold mr-1.5 select-none\">•</span>北港媽祖在雲林縣 ",
+          "cls": "font-serif text-slate-800 font-medium inline-flex items-center"
+        },
+        {
+          "t": "[北港媽祖佇雲林縣]",
+          "cls": "font-serif font-bold text-rose-600 bg-rose-50 border border-rose-300 px-2 py-0.5 rounded shadow-2xs mx-1 inline-block"
+        }
+      ],
+      [
+        {
+          "t": "Pak-káng Má-tsóo tī Hûn-lîm-kuān",
+          "lineCls": "lyric-tailo-line text-blue-600 font-sans font-medium text-sm sm:text-base tracking-wider pl-6 sm:pl-7 -mt-0.5 mb-2.5 flex items-center gap-1.5",
+          "cls": "inline-block text-blue-600 font-sans font-medium"
+        }
+      ],
+      [
+        {
+          "type": "space"
+        }
+      ],
+      [
+        {
+          "t": "<span class=\"text-emerald-500 font-bold mr-1.5 select-none\">•</span>嘉義新港有奉天宮 ",
+          "cls": "font-serif text-slate-800 font-medium inline-flex items-center"
+        },
+        {
+          "t": "[嘉義新港有奉天宮]",
+          "cls": "font-serif font-bold text-rose-600 bg-rose-50 border border-rose-300 px-2 py-0.5 rounded shadow-2xs mx-1 inline-block"
+        }
+      ],
+      [
+        {
+          "t": "Ka-gī Sin-káng ū Hōng-thian-kiong",
+          "lineCls": "lyric-tailo-line text-blue-600 font-sans font-medium text-sm sm:text-base tracking-wider pl-6 sm:pl-7 -mt-0.5 mb-2.5 flex items-center gap-1.5",
+          "cls": "inline-block text-blue-600 font-sans font-medium"
+        }
+      ],
+      [
+        {
+          "t": "<span class=\"text-emerald-500 font-bold mr-1.5 select-none\">•</span>彌陀舊港有三千宮 ",
+          "cls": "font-serif text-slate-800 font-medium inline-flex items-center"
+        },
+        {
+          "t": "[彌陀舊港有三千宮]",
+          "cls": "font-serif font-bold text-rose-600 bg-rose-50 border border-rose-300 px-2 py-0.5 rounded shadow-2xs mx-1 inline-block"
+        }
+      ],
+      [
+        {
+          "t": "Mí-tôo Kū-káng ū Sam-tshian-kiong",
+          "lineCls": "lyric-tailo-line text-blue-600 font-sans font-medium text-sm sm:text-base tracking-wider pl-6 sm:pl-7 -mt-0.5 mb-2.5 flex items-center gap-1.5",
+          "cls": "inline-block text-blue-600 font-sans font-medium"
+        }
+      ],
+      [
+        {
+          "t": "<span class=\"text-emerald-500 font-bold mr-1.5 select-none\">•</span>中港不用說當然在臺中 ",
+          "cls": "font-serif text-slate-800 font-medium inline-flex items-center"
+        },
+        {
+          "t": "[中港免講嘛佇臺中]",
+          "cls": "font-serif font-bold text-rose-600 bg-rose-50 border border-rose-300 px-2 py-0.5 rounded shadow-2xs mx-1 inline-block"
+        }
+      ],
+      [
+        {
+          "t": "Tiong-káng bián-kóng mā tī Tâi-tiong",
+          "lineCls": "lyric-tailo-line text-blue-600 font-sans font-medium text-sm sm:text-base tracking-wider pl-6 sm:pl-7 -mt-0.5 mb-2.5 flex items-center gap-1.5",
+          "cls": "inline-block text-blue-600 font-sans font-medium"
+        }
+      ],
+      [
+        {
+          "t": "<span class=\"text-emerald-500 font-bold mr-1.5 select-none\">•</span>大港小港都在高雄 ",
+          "cls": "font-serif text-slate-800 font-medium inline-flex items-center"
+        },
+        {
+          "t": "[大港小港攏佇高雄]",
+          "cls": "font-serif font-bold text-rose-600 bg-rose-50 border border-rose-300 px-2 py-0.5 rounded shadow-2xs mx-1 inline-block"
+        }
+      ],
+      [
+        {
+          "t": "Tuā-káng Sió-káng lóng tī Ko-hiông",
+          "lineCls": "lyric-tailo-line text-blue-600 font-sans font-medium text-sm sm:text-base tracking-wider pl-6 sm:pl-7 -mt-0.5 mb-2.5 flex items-center gap-1.5",
+          "cls": "inline-block text-blue-600 font-sans font-medium"
+        }
+      ],
+      [
+        {
+          "type": "space"
+        }
+      ],
+      [
+        {
+          "t": "<span class=\"px-1.5 py-0.5 rounded bg-amber-100 text-amber-800 text-[11px] font-bold inline-flex items-center justify-center mr-1.5 select-none font-sans\">各地腔口</span>美麗的寶島是臺灣 ",
+          "cls": "font-serif text-slate-800 font-medium inline-flex items-center"
+        },
+        {
+          "t": "[美麗的寶島是臺灣]",
+          "cls": "font-serif font-bold text-rose-600 bg-rose-50 border border-rose-300 px-2 py-0.5 rounded shadow-2xs mx-1 inline-block"
+        }
+      ],
+      [
+        {
+          "t": "bí-lē ê pó-tó sī Tâi-uân",
+          "lineCls": "lyric-tailo-line text-blue-600 font-sans font-medium text-sm sm:text-base tracking-wider pl-6 sm:pl-7 -mt-0.5 mb-2.5 flex items-center gap-1.5",
+          "cls": "inline-block text-blue-600 font-sans font-medium"
+        }
+      ],
+      [
+        {
+          "t": "<span class=\"text-emerald-500 font-bold mr-1.5 select-none\">•</span>人說最美的風景就是人 ",
+          "cls": "font-serif text-slate-800 font-medium inline-flex items-center"
+        },
+        {
+          "t": "[人講上媠的風景就是人]",
+          "cls": "font-serif font-bold text-rose-600 bg-rose-50 border border-rose-300 px-2 py-0.5 rounded shadow-2xs mx-1 inline-block"
+        }
+      ],
+      [
+        {
+          "t": "lâng kóng siōng suí ê hong-kíng tiō-sī lâng",
+          "lineCls": "lyric-tailo-line text-blue-600 font-sans font-medium text-sm sm:text-base tracking-wider pl-6 sm:pl-7 -mt-0.5 mb-2.5 flex items-center gap-1.5",
+          "cls": "inline-block text-blue-600 font-sans font-medium"
+        }
+      ],
+      [
+        {
+          "t": "<span class=\"text-emerald-500 font-bold mr-1.5 select-none\">•</span>各地的口音要聽分明 ",
+          "cls": "font-serif text-slate-800 font-medium inline-flex items-center"
+        },
+        {
+          "t": "[各地的腔口愛聽分明]",
+          "cls": "font-serif font-bold text-rose-600 bg-rose-50 border border-rose-300 px-2 py-0.5 rounded shadow-2xs mx-1 inline-block"
+        }
+      ],
+      [
+        {
+          "t": "kok-tē ê khiunn-kháu ài thiann hun-bîng",
+          "lineCls": "lyric-tailo-line text-blue-600 font-sans font-medium text-sm sm:text-base tracking-wider pl-6 sm:pl-7 -mt-0.5 mb-2.5 flex items-center gap-1.5",
+          "cls": "inline-block text-blue-600 font-sans font-medium"
+        }
+      ],
+      [
+        {
+          "t": "<span class=\"text-emerald-500 font-bold mr-1.5 select-none\">•</span>南腔北調全都不一樣 ",
+          "cls": "font-serif text-slate-800 font-medium inline-flex items-center"
+        },
+        {
+          "t": "[南腔北調攏嘛無相仝]",
+          "cls": "font-serif font-bold text-rose-600 bg-rose-50 border border-rose-300 px-2 py-0.5 rounded shadow-2xs mx-1 inline-block"
+        }
+      ],
+      [
+        {
+          "t": "lâm-khiunn pak-tiāu lóng-mā bô sio-kâng",
+          "lineCls": "lyric-tailo-line text-blue-600 font-sans font-medium text-sm sm:text-base tracking-wider pl-6 sm:pl-7 -mt-0.5 mb-2.5 flex items-center gap-1.5",
+          "cls": "inline-block text-blue-600 font-sans font-medium"
+        }
+      ],
+      [
+        {
+          "type": "space"
+        }
+      ],
+      [
+        {
+          "t": "<span class=\"text-emerald-500 font-bold mr-1.5 select-none\">•</span>你是誰？那是臺北人 ",
+          "cls": "font-serif text-slate-800 font-medium inline-flex items-center"
+        },
+        {
+          "t": "[你是誰 彼是臺北人]",
+          "cls": "font-serif font-bold text-rose-600 bg-rose-50 border border-rose-300 px-2 py-0.5 rounded shadow-2xs mx-1 inline-block"
+        }
+      ],
+      [
+        {
+          "t": "lí sī siáng  he sī Tâi-pak-lâng",
+          "lineCls": "lyric-tailo-line text-blue-600 font-sans font-medium text-sm sm:text-base tracking-wider pl-6 sm:pl-7 -mt-0.5 mb-2.5 flex items-center gap-1.5",
+          "cls": "inline-block text-blue-600 font-sans font-medium"
+        }
+      ],
+      [
+        {
+          "t": "<span class=\"text-emerald-500 font-bold mr-1.5 select-none\">•</span>你是誰？那個雲林人 ",
+          "cls": "font-serif text-slate-800 font-medium inline-flex items-center"
+        },
+        {
+          "t": "[你是誰 彼个雲林人]",
+          "cls": "font-serif font-bold text-rose-600 bg-rose-50 border border-rose-300 px-2 py-0.5 rounded shadow-2xs mx-1 inline-block"
+        }
+      ],
+      [
+        {
+          "t": "lí sī siâng  hit ê Hûn-lîm-lâng",
+          "lineCls": "lyric-tailo-line text-blue-600 font-sans font-medium text-sm sm:text-base tracking-wider pl-6 sm:pl-7 -mt-0.5 mb-2.5 flex items-center gap-1.5",
+          "cls": "inline-block text-blue-600 font-sans font-medium"
+        }
+      ],
+      [
+        {
+          "t": "<span class=\"text-emerald-500 font-bold mr-1.5 select-none\">•</span>你是誰？他是彰化人 ",
+          "cls": "font-serif text-slate-800 font-medium inline-flex items-center"
+        },
+        {
+          "t": "[你是誰 伊是彰化人]",
+          "cls": "font-serif font-bold text-rose-600 bg-rose-50 border border-rose-300 px-2 py-0.5 rounded shadow-2xs mx-1 inline-block"
+        }
+      ],
+      [
+        {
+          "t": "lí sī tsiâ  i sī Tsiang-huà-lâng",
+          "lineCls": "lyric-tailo-line text-blue-600 font-sans font-medium text-sm sm:text-base tracking-wider pl-6 sm:pl-7 -mt-0.5 mb-2.5 flex items-center gap-1.5",
+          "cls": "inline-block text-blue-600 font-sans font-medium"
+        }
+      ],
+      [
+        {
+          "t": "<span class=\"text-emerald-500 font-bold mr-1.5 select-none\">•</span>啊你是誰？在下古早人 ",
+          "cls": "font-serif text-slate-800 font-medium inline-flex items-center"
+        },
+        {
+          "t": "[啊你是誰 在下古早人]",
+          "cls": "font-serif font-bold text-rose-600 bg-rose-50 border border-rose-300 px-2 py-0.5 rounded shadow-2xs mx-1 inline-block"
+        }
+      ],
+      [
+        {
+          "t": "ah lí sī suî  tsāi-hā kóo-tsá-lâng",
+          "lineCls": "lyric-tailo-line text-blue-600 font-sans font-medium text-sm sm:text-base tracking-wider pl-6 sm:pl-7 -mt-0.5 mb-2.5 flex items-center gap-1.5",
+          "cls": "inline-block text-blue-600 font-sans font-medium"
+        }
+      ],
+      [
+        {
+          "type": "space"
+        }
+      ],
+      [
+        {
+          "t": "<span class=\"text-emerald-500 font-bold mr-1.5 select-none\">•</span>吃飯配滷蛋，是宜蘭人 ",
+          "cls": "font-serif text-slate-800 font-medium inline-flex items-center"
+        },
+        {
+          "t": "[食飯配滷卵 是宜蘭人]",
+          "cls": "font-serif font-bold text-rose-600 bg-rose-50 border border-rose-300 px-2 py-0.5 rounded shadow-2xs mx-1 inline-block"
+        }
+      ],
+      [
+        {
+          "t": "tsia̍h-puínn phuè lóo-nuí  sī Gî-lân-lâng",
+          "lineCls": "lyric-tailo-line text-blue-600 font-sans font-medium text-sm sm:text-base tracking-wider pl-6 sm:pl-7 -mt-0.5 mb-2.5 flex items-center gap-1.5",
+          "cls": "inline-block text-blue-600 font-sans font-medium"
+        }
+      ],
+      [
+        {
+          "t": "<span class=\"text-emerald-500 font-bold mr-1.5 select-none\">•</span>男生女生，那是金門人 ",
+          "cls": "font-serif text-slate-800 font-medium inline-flex items-center"
+        },
+        {
+          "t": "[查埔查某 彼是金門人]",
+          "cls": "font-serif font-bold text-rose-600 bg-rose-50 border border-rose-300 px-2 py-0.5 rounded shadow-2xs mx-1 inline-block"
+        }
+      ],
+      [
+        {
+          "t": "tsa-pio tsa-bió  he sī Kim-mn̂g-lâng",
+          "lineCls": "lyric-tailo-line text-blue-600 font-sans font-medium text-sm sm:text-base tracking-wider pl-6 sm:pl-7 -mt-0.5 mb-2.5 flex items-center gap-1.5",
+          "cls": "inline-block text-blue-600 font-sans font-medium"
+        }
+      ],
+      [
+        {
+          "t": "<span class=\"text-emerald-500 font-bold mr-1.5 select-none\">•</span>啊你在忙什麼事？是我們澎湖人 ",
+          "cls": "font-serif text-slate-800 font-medium inline-flex items-center"
+        },
+        {
+          "t": "[啊你咧乜代 是阮澎湖人]",
+          "cls": "font-serif font-bold text-rose-600 bg-rose-50 border border-rose-300 px-2 py-0.5 rounded shadow-2xs mx-1 inline-block"
+        }
+      ],
+      [
+        {
+          "t": "ah lú leh bín-tāi  sī gún Phênn-ôo-lâng",
+          "lineCls": "lyric-tailo-line text-blue-600 font-sans font-medium text-sm sm:text-base tracking-wider pl-6 sm:pl-7 -mt-0.5 mb-2.5 flex items-center gap-1.5",
+          "cls": "inline-block text-blue-600 font-sans font-medium"
+        }
+      ],
+      [
+        {
+          "t": "<span class=\"text-emerald-500 font-bold mr-1.5 select-none\">•</span>說話不一樣，是鹿港人 ",
+          "cls": "font-serif text-slate-800 font-medium inline-flex items-center"
+        },
+        {
+          "t": "[講話無相仝 是鹿港人]",
+          "cls": "font-serif font-bold text-rose-600 bg-rose-50 border border-rose-300 px-2 py-0.5 rounded shadow-2xs mx-1 inline-block"
+        }
+      ],
+      [
+        {
+          "t": "kóng-uē bô sann-sâng  sī Lo̍k-káng-lâng",
+          "lineCls": "lyric-tailo-line text-blue-600 font-sans font-medium text-sm sm:text-base tracking-wider pl-6 sm:pl-7 -mt-0.5 mb-2.5 flex items-center gap-1.5",
+          "cls": "inline-block text-blue-600 font-sans font-medium"
+        }
+      ],
+      [
+        {
+          "type": "space"
+        }
+      ],
+      [
+        {
+          "t": "<span class=\"px-1.5 py-0.5 rounded bg-rose-100 text-rose-800 text-[11px] font-bold inline-flex items-center justify-center mr-1.5 select-none font-sans\">夜市廟口</span>現代的寶島是臺灣 ",
+          "cls": "font-serif text-slate-800 font-medium inline-flex items-center"
+        },
+        {
+          "t": "[現代的寶島是臺灣]",
+          "cls": "font-serif font-bold text-rose-600 bg-rose-50 border border-rose-300 px-2 py-0.5 rounded shadow-2xs mx-1 inline-block"
+        }
+      ],
+      [
+        {
+          "t": "hiān-tāi ê pó-tó sī Tâi-uân",
+          "lineCls": "lyric-tailo-line text-blue-600 font-sans font-medium text-sm sm:text-base tracking-wider pl-6 sm:pl-7 -mt-0.5 mb-2.5 flex items-center gap-1.5",
+          "cls": "inline-block text-blue-600 font-sans font-medium"
+        }
+      ],
+      [
+        {
+          "t": "<span class=\"text-emerald-500 font-bold mr-1.5 select-none\">•</span>山珍海味非常齊全 ",
+          "cls": "font-serif text-slate-800 font-medium inline-flex items-center"
+        },
+        {
+          "t": "[山珍海味是蓋齊全]",
+          "cls": "font-serif font-bold text-rose-600 bg-rose-50 border border-rose-300 px-2 py-0.5 rounded shadow-2xs mx-1 inline-block"
+        }
+      ],
+      [
+        {
+          "t": "san-tin hái-bī sī kài tsê-tsuân",
+          "lineCls": "lyric-tailo-line text-blue-600 font-sans font-medium text-sm sm:text-base tracking-wider pl-6 sm:pl-7 -mt-0.5 mb-2.5 flex items-center gap-1.5",
+          "cls": "inline-block text-blue-600 font-sans font-medium"
+        }
+      ],
+      [
+        {
+          "t": "<span class=\"text-emerald-500 font-bold mr-1.5 select-none\">•</span>你若有空快跟著我來 ",
+          "cls": "font-serif text-slate-800 font-medium inline-flex items-center"
+        },
+        {
+          "t": "[你若有閒緊隨我來]",
+          "cls": "font-serif font-bold text-rose-600 bg-rose-50 border border-rose-300 px-2 py-0.5 rounded shadow-2xs mx-1 inline-block"
+        }
+      ],
+      [
+        {
+          "t": "lí nā ū-îng kín suî guá lâi",
+          "lineCls": "lyric-tailo-line text-blue-600 font-sans font-medium text-sm sm:text-base tracking-wider pl-6 sm:pl-7 -mt-0.5 mb-2.5 flex items-center gap-1.5",
+          "cls": "inline-block text-blue-600 font-sans font-medium"
+        }
+      ],
+      [
+        {
+          "t": "<span class=\"text-emerald-500 font-bold mr-1.5 select-none\">•</span>各地名產我都準備好了 ",
+          "cls": "font-serif text-slate-800 font-medium inline-flex items-center"
+        },
+        {
+          "t": "[各地名產我攏有攢]",
+          "cls": "font-serif font-bold text-rose-600 bg-rose-50 border border-rose-300 px-2 py-0.5 rounded shadow-2xs mx-1 inline-block"
+        }
+      ],
+      [
+        {
+          "t": "kok-tē bîng-sán guá lóng ū tshuân",
+          "lineCls": "lyric-tailo-line text-blue-600 font-sans font-medium text-sm sm:text-base tracking-wider pl-6 sm:pl-7 -mt-0.5 mb-2.5 flex items-center gap-1.5",
+          "cls": "inline-block text-blue-600 font-sans font-medium"
+        }
+      ],
+      [
+        {
+          "type": "space"
+        }
+      ],
+      [
+        {
+          "t": "<span class=\"text-emerald-500 font-bold mr-1.5 select-none\">•</span>跟我來夜市，你就知道 ",
+          "cls": "font-serif text-slate-800 font-medium inline-flex items-center"
+        },
+        {
+          "t": "[綴我來夜市 你就知]",
+          "cls": "font-serif font-bold text-rose-600 bg-rose-50 border border-rose-300 px-2 py-0.5 rounded shadow-2xs mx-1 inline-block"
+        }
+      ],
+      [
+        {
+          "t": "tuè guá lâi iā-tshī  lí tiō tsai",
+          "lineCls": "lyric-tailo-line text-blue-600 font-sans font-medium text-sm sm:text-base tracking-wider pl-6 sm:pl-7 -mt-0.5 mb-2.5 flex items-center gap-1.5",
+          "cls": "inline-block text-blue-600 font-sans font-medium"
+        }
+      ],
+      [
+        {
+          "t": "<span class=\"text-emerald-500 font-bold mr-1.5 select-none\">•</span>各種的口味都很厲害 ",
+          "cls": "font-serif text-slate-800 font-medium inline-flex items-center"
+        },
+        {
+          "t": "[各種的口味 是足厲害]",
+          "cls": "font-serif font-bold text-rose-600 bg-rose-50 border border-rose-300 px-2 py-0.5 rounded shadow-2xs mx-1 inline-block"
+        }
+      ],
+      [
+        {
+          "t": "kok-tsióng ê kháu-bī  sī tsiok lī-hāi",
+          "lineCls": "lyric-tailo-line text-blue-600 font-sans font-medium text-sm sm:text-base tracking-wider pl-6 sm:pl-7 -mt-0.5 mb-2.5 flex items-center gap-1.5",
+          "cls": "inline-block text-blue-600 font-sans font-medium"
+        }
+      ],
+      [
+        {
+          "t": "<span class=\"text-emerald-500 font-bold mr-1.5 select-none\">•</span>舉世聞名的是珍珠奶茶 ",
+          "cls": "font-serif text-slate-800 font-medium inline-flex items-center"
+        },
+        {
+          "t": "[世界有名是珍奶]",
+          "cls": "font-serif font-bold text-rose-600 bg-rose-50 border border-rose-300 px-2 py-0.5 rounded shadow-2xs mx-1 inline-block"
+        }
+      ],
+      [
+        {
+          "t": "sè-kài ū-miâ sī zhēnnǎi",
+          "lineCls": "lyric-tailo-line text-blue-600 font-sans font-medium text-sm sm:text-base tracking-wider pl-6 sm:pl-7 -mt-0.5 mb-2.5 flex items-center gap-1.5",
+          "cls": "inline-block text-blue-600 font-sans font-medium"
+        }
+      ],
+      [
+        {
+          "t": "<span class=\"text-emerald-500 font-bold mr-1.5 select-none\">•</span>鄉民最愛請人吃雞排 ",
+          "cls": "font-serif text-slate-800 font-medium inline-flex items-center"
+        },
+        {
+          "t": "[鄉民上愛請人食雞排]",
+          "cls": "font-serif font-bold text-rose-600 bg-rose-50 border border-rose-300 px-2 py-0.5 rounded shadow-2xs mx-1 inline-block"
+        }
+      ],
+      [
+        {
+          "t": "xiāngmín siōng ài tshiánn lâng tsia̍h ke-pâi",
+          "lineCls": "lyric-tailo-line text-blue-600 font-sans font-medium text-sm sm:text-base tracking-wider pl-6 sm:pl-7 -mt-0.5 mb-2.5 flex items-center gap-1.5",
+          "cls": "inline-block text-blue-600 font-sans font-medium"
+        }
+      ],
+      [
+        {
+          "type": "space"
+        }
+      ],
+      [
+        {
+          "t": "<span class=\"text-emerald-500 font-bold mr-1.5 select-none\">•</span>跟我來廟口逛老街 ",
+          "cls": "font-serif text-slate-800 font-medium inline-flex items-center"
+        },
+        {
+          "t": "[佮我來廟口踅老街]",
+          "cls": "font-serif font-bold text-rose-600 bg-rose-50 border border-rose-300 px-2 py-0.5 rounded shadow-2xs mx-1 inline-block"
+        }
+      ],
+      [
+        {
+          "t": "kah guá lâi biō-kháu se̍h lāu-ke",
+          "lineCls": "lyric-tailo-line text-blue-600 font-sans font-medium text-sm sm:text-base tracking-wider pl-6 sm:pl-7 -mt-0.5 mb-2.5 flex items-center gap-1.5",
+          "cls": "inline-block text-blue-600 font-sans font-medium"
+        }
+      ],
+      [
+        {
+          "t": "<span class=\"text-emerald-500 font-bold mr-1.5 select-none\">•</span>道地的滋味真的非常多 ",
+          "cls": "font-serif text-slate-800 font-medium inline-flex items-center"
+        },
+        {
+          "t": "[正港的滋味是有夠濟]",
+          "cls": "font-serif font-bold text-rose-600 bg-rose-50 border border-rose-300 px-2 py-0.5 rounded shadow-2xs mx-1 inline-block"
+        }
+      ],
+      [
+        {
+          "t": "tsiànn-káng ê tsu-bī sī ū-kàu tsuē",
+          "lineCls": "lyric-tailo-line text-blue-600 font-sans font-medium text-sm sm:text-base tracking-wider pl-6 sm:pl-7 -mt-0.5 mb-2.5 flex items-center gap-1.5",
+          "cls": "inline-block text-blue-600 font-sans font-medium"
+        }
+      ],
+      [
+        {
+          "t": "<span class=\"text-emerald-500 font-bold mr-1.5 select-none\">•</span>芋粿、甜粿、蘿蔔糕 ",
+          "cls": "font-serif text-slate-800 font-medium inline-flex items-center"
+        },
+        {
+          "t": "[芋粿甜粿菜頭粿]",
+          "cls": "font-serif font-bold text-rose-600 bg-rose-50 border border-rose-300 px-2 py-0.5 rounded shadow-2xs mx-1 inline-block"
+        }
+      ],
+      [
+        {
+          "t": "ōo-kué tinn-kué tshài-thâu-kué",
+          "lineCls": "lyric-tailo-line text-blue-600 font-sans font-medium text-sm sm:text-base tracking-wider pl-6 sm:pl-7 -mt-0.5 mb-2.5 flex items-center gap-1.5",
+          "cls": "inline-block text-blue-600 font-sans font-medium"
+        }
+      ],
+      [
+        {
+          "t": "<span class=\"text-emerald-500 font-bold mr-1.5 select-none\">•</span>內行的就來吃桶仔雞 ",
+          "cls": "font-serif text-slate-800 font-medium inline-flex items-center"
+        },
+        {
+          "t": "[內行的來食桶仔雞]",
+          "cls": "font-serif font-bold text-rose-600 bg-rose-50 border border-rose-300 px-2 py-0.5 rounded shadow-2xs mx-1 inline-block"
+        }
+      ],
+      [
+        {
+          "t": "lāi-hâng--ê lâi tsia̍h tháng-á-ke",
+          "lineCls": "lyric-tailo-line text-blue-600 font-sans font-medium text-sm sm:text-base tracking-wider pl-6 sm:pl-7 -mt-0.5 mb-2.5 flex items-center gap-1.5",
+          "cls": "inline-block text-blue-600 font-sans font-medium"
+        }
+      ],
+      [
+        {
+          "type": "space"
+        }
+      ],
+      [
+        {
+          "t": "<span class=\"px-1.5 py-0.5 rounded bg-rose-100 text-rose-800 text-[11px] font-bold inline-flex items-center justify-center mr-1.5 select-none font-sans\">美食RAP</span>當歸鴨、擔仔麵、蚵仔麵線加香菜 ",
+          "cls": "font-serif text-slate-800 font-medium inline-flex items-center"
+        },
+        {
+          "t": "[當歸鴨 擔仔麵 蚵仔麵線摻芫荽]",
+          "cls": "font-serif font-bold text-rose-600 bg-rose-50 border border-rose-300 px-2 py-0.5 rounded shadow-2xs mx-1 inline-block"
+        }
+      ],
+      [
+        {
+          "t": "tong-kui-ah  tànn-á-mī  ô-á-mī-suànn tsham iân-sui",
+          "lineCls": "lyric-tailo-line text-blue-600 font-sans font-medium text-sm sm:text-base tracking-wider pl-6 sm:pl-7 -mt-0.5 mb-2.5 flex items-center gap-1.5",
+          "cls": "inline-block text-blue-600 font-sans font-medium"
+        }
+      ],
+      [
+        {
+          "t": "<span class=\"text-emerald-500 font-bold mr-1.5 select-none\">•</span>潤餅捲、刈包、麻油雞，都是古早味 ",
+          "cls": "font-serif text-slate-800 font-medium inline-flex items-center"
+        },
+        {
+          "t": "[潤餅𩛩 虎咬豬 麻油雞 是古早味]",
+          "cls": "font-serif font-bold text-rose-600 bg-rose-50 border border-rose-300 px-2 py-0.5 rounded shadow-2xs mx-1 inline-block"
+        }
+      ],
+      [
+        {
+          "t": "jūn-piánn-kauh  hóo-kā-ti  muâ-iû-ke  sī kóo-tsá-bī",
+          "lineCls": "lyric-tailo-line text-blue-600 font-sans font-medium text-sm sm:text-base tracking-wider pl-6 sm:pl-7 -mt-0.5 mb-2.5 flex items-center gap-1.5",
+          "cls": "inline-block text-blue-600 font-sans font-medium"
+        }
+      ],
+      [
+        {
+          "t": "<span class=\"text-emerald-500 font-bold mr-1.5 select-none\">•</span>烤地瓜、水煮玉米、鹽酥雞 ",
+          "cls": "font-serif text-slate-800 font-medium inline-flex items-center"
+        },
+        {
+          "t": "[烘番薯 煠番麥 鹽酥雞]",
+          "cls": "font-serif font-bold text-rose-600 bg-rose-50 border border-rose-300 px-2 py-0.5 rounded shadow-2xs mx-1 inline-block"
+        }
+      ],
+      [
+        {
+          "t": "hang han-tsî  sa̍h huan-be̍h  iâm-soo-ke",
+          "lineCls": "lyric-tailo-line text-blue-600 font-sans font-medium text-sm sm:text-base tracking-wider pl-6 sm:pl-7 -mt-0.5 mb-2.5 flex items-center gap-1.5",
+          "cls": "inline-block text-blue-600 font-sans font-medium"
+        }
+      ],
+      [
+        {
+          "t": "<span class=\"text-emerald-500 font-bold mr-1.5 select-none\">•</span>配上冬瓜茶 ",
+          "cls": "font-serif text-slate-800 font-medium inline-flex items-center"
+        },
+        {
+          "t": "[配冬瓜茶]",
+          "cls": "font-serif font-bold text-rose-600 bg-rose-50 border border-rose-300 px-2 py-0.5 rounded shadow-2xs mx-1 inline-block"
+        }
+      ],
+      [
+        {
+          "t": "phuè tang-kue-tê",
+          "lineCls": "lyric-tailo-line text-blue-600 font-sans font-medium text-sm sm:text-base tracking-wider pl-6 sm:pl-7 -mt-0.5 mb-2.5 flex items-center gap-1.5",
+          "cls": "inline-block text-blue-600 font-sans font-medium"
+        }
+      ],
+      [
+        {
+          "t": "<span class=\"text-emerald-500 font-bold mr-1.5 select-none\">•</span>豬血糕、燒酒螺、臭豆腐 ",
+          "cls": "font-serif text-slate-800 font-medium inline-flex items-center"
+        },
+        {
+          "t": "[豬血粿 燒酒螺 臭豆腐]",
+          "cls": "font-serif font-bold text-rose-600 bg-rose-50 border border-rose-300 px-2 py-0.5 rounded shadow-2xs mx-1 inline-block"
+        }
+      ],
+      [
+        {
+          "t": "ti-hueh-kué  sio-tsiú-lê  tshàu-tāu-hū",
+          "lineCls": "lyric-tailo-line text-blue-600 font-sans font-medium text-sm sm:text-base tracking-wider pl-6 sm:pl-7 -mt-0.5 mb-2.5 flex items-center gap-1.5",
+          "cls": "inline-block text-blue-600 font-sans font-medium"
+        }
+      ],
+      [
+        {
+          "t": "<span class=\"text-emerald-500 font-bold mr-1.5 select-none\">•</span>配上冰豆花 ",
+          "cls": "font-serif text-slate-800 font-medium inline-flex items-center"
+        },
+        {
+          "t": "[配冰豆花]",
+          "cls": "font-serif font-bold text-rose-600 bg-rose-50 border border-rose-300 px-2 py-0.5 rounded shadow-2xs mx-1 inline-block"
+        }
+      ],
+      [
+        {
+          "t": "phuè ping tāu-hue",
+          "lineCls": "lyric-tailo-line text-blue-600 font-sans font-medium text-sm sm:text-base tracking-wider pl-6 sm:pl-7 -mt-0.5 mb-2.5 flex items-center gap-1.5",
+          "cls": "inline-block text-blue-600 font-sans font-medium"
+        }
+      ],
+      [
+        {
+          "type": "space"
+        }
+      ],
+      [
+        {
+          "t": "<span class=\"text-emerald-500 font-bold mr-1.5 select-none\">•</span>紅燒鰻、白菜滷、燒酒蝦 ",
+          "cls": "font-serif text-slate-800 font-medium inline-flex items-center"
+        },
+        {
+          "t": "[紅燒鰻 白菜滷 燒酒蝦]",
+          "cls": "font-serif font-bold text-rose-600 bg-rose-50 border border-rose-300 px-2 py-0.5 rounded shadow-2xs mx-1 inline-block"
+        }
+      ],
+      [
+        {
+          "t": "âng-sio-muâ  pe̍h-tshài-lóo  sio-tsiú-hê",
+          "lineCls": "lyric-tailo-line text-blue-600 font-sans font-medium text-sm sm:text-base tracking-wider pl-6 sm:pl-7 -mt-0.5 mb-2.5 flex items-center gap-1.5",
+          "cls": "inline-block text-blue-600 font-sans font-medium"
+        }
+      ],
+      [
+        {
+          "t": "<span class=\"text-emerald-500 font-bold mr-1.5 select-none\">•</span>加上羊肉爐 ",
+          "cls": "font-serif text-slate-800 font-medium inline-flex items-center"
+        },
+        {
+          "t": "[佮羊肉爐]",
+          "cls": "font-serif font-bold text-rose-600 bg-rose-50 border border-rose-300 px-2 py-0.5 rounded shadow-2xs mx-1 inline-block"
+        }
+      ],
+      [
+        {
+          "t": "kah iûnn-bah-lôo",
+          "lineCls": "lyric-tailo-line text-blue-600 font-sans font-medium text-sm sm:text-base tracking-wider pl-6 sm:pl-7 -mt-0.5 mb-2.5 flex items-center gap-1.5",
+          "cls": "inline-block text-blue-600 font-sans font-medium"
+        }
+      ],
+      [
+        {
+          "t": "<span class=\"text-emerald-500 font-bold mr-1.5 select-none\">•</span>蚵仔煎、鼎邊趖、炒米粉 ",
+          "cls": "font-serif text-slate-800 font-medium inline-flex items-center"
+        },
+        {
+          "t": "[蚵仔煎 鼎邊趖 米粉炒]",
+          "cls": "font-serif font-bold text-rose-600 bg-rose-50 border border-rose-300 px-2 py-0.5 rounded shadow-2xs mx-1 inline-block"
+        }
+      ],
+      [
+        {
+          "t": "ô-á-tsian  tiánn-pinn-sô  bí-hún-tshá",
+          "lineCls": "lyric-tailo-line text-blue-600 font-sans font-medium text-sm sm:text-base tracking-wider pl-6 sm:pl-7 -mt-0.5 mb-2.5 flex items-center gap-1.5",
+          "cls": "inline-block text-blue-600 font-sans font-medium"
+        }
+      ],
+      [
+        {
+          "t": "<span class=\"text-emerald-500 font-bold mr-1.5 select-none\">•</span>加上筒仔米糕 ",
+          "cls": "font-serif text-slate-800 font-medium inline-flex items-center"
+        },
+        {
+          "t": "[佮筒仔米糕]",
+          "cls": "font-serif font-bold text-rose-600 bg-rose-50 border border-rose-300 px-2 py-0.5 rounded shadow-2xs mx-1 inline-block"
+        }
+      ],
+      [
+        {
+          "t": "kah tâng-á-bí-ko",
+          "lineCls": "lyric-tailo-line text-blue-600 font-sans font-medium text-sm sm:text-base tracking-wider pl-6 sm:pl-7 -mt-0.5 mb-2.5 flex items-center gap-1.5",
+          "cls": "inline-block text-blue-600 font-sans font-medium"
+        }
+      ],
+      [
+        {
+          "type": "space"
+        }
+      ],
+      [
+        {
+          "t": "<span class=\"px-1.5 py-0.5 rounded bg-emerald-100 text-emerald-800 text-[11px] font-bold inline-flex items-center justify-center mr-1.5 select-none font-sans\">尾聲</span>來逛夜市，氣氛真是好極了 ",
+          "cls": "font-serif text-slate-800 font-medium inline-flex items-center"
+        },
+        {
+          "t": "[來夜市 氣氛有夠好]",
+          "cls": "font-serif font-bold text-rose-600 bg-rose-50 border border-rose-300 px-2 py-0.5 rounded shadow-2xs mx-1 inline-block"
+        }
+      ],
+      [
+        {
+          "t": "lâi iā-tshī  khì-hun ū-kàu hó",
+          "lineCls": "lyric-tailo-line text-blue-600 font-sans font-medium text-sm sm:text-base tracking-wider pl-6 sm:pl-7 -mt-0.5 mb-2.5 flex items-center gap-1.5",
+          "cls": "inline-block text-blue-600 font-sans font-medium"
+        }
+      ],
+      [
+        {
+          "t": "<span class=\"text-emerald-500 font-bold mr-1.5 select-none\">•</span>有吃又有得拿，怎麼算都划算 ",
+          "cls": "font-serif text-slate-800 font-medium inline-flex items-center"
+        },
+        {
+          "t": "[有食有掠 算會和]",
+          "cls": "font-serif font-bold text-rose-600 bg-rose-50 border border-rose-300 px-2 py-0.5 rounded shadow-2xs mx-1 inline-block"
+        }
+      ],
+      [
+        {
+          "t": "ū tsia̍h ū lia̍h  sǹg ē-hô",
+          "lineCls": "lyric-tailo-line text-blue-600 font-sans font-medium text-sm sm:text-base tracking-wider pl-6 sm:pl-7 -mt-0.5 mb-2.5 flex items-center gap-1.5",
+          "cls": "inline-block text-blue-600 font-sans font-medium"
+        }
+      ],
+      [
+        {
+          "type": "space"
+        }
+      ],
+      [
+        {
+          "t": "<span class=\"text-emerald-500 font-bold mr-1.5 select-none\">•</span>來到廟口，到處都是寶物 ",
+          "cls": "font-serif text-slate-800 font-medium inline-flex items-center"
+        },
+        {
+          "t": "[來廟口四界攏是寶]",
+          "cls": "font-serif font-bold text-rose-600 bg-rose-50 border border-rose-300 px-2 py-0.5 rounded shadow-2xs mx-1 inline-block"
+        }
+      ],
+      [
+        {
+          "t": "lâi biō-kháu sì-kuè lóng-sī pó",
+          "lineCls": "lyric-tailo-line text-blue-600 font-sans font-medium text-sm sm:text-base tracking-wider pl-6 sm:pl-7 -mt-0.5 mb-2.5 flex items-center gap-1.5",
+          "cls": "inline-block text-blue-600 font-sans font-medium"
+        }
+      ],
+      [
+        {
+          "t": "<span class=\"text-emerald-500 font-bold mr-1.5 select-none\">•</span>有神明保佑又好玩 ",
+          "cls": "font-serif text-slate-800 font-medium inline-flex items-center"
+        },
+        {
+          "t": "[有保庇閣好𨑨迌]",
+          "cls": "font-serif font-bold text-rose-600 bg-rose-50 border border-rose-300 px-2 py-0.5 rounded shadow-2xs mx-1 inline-block"
+        }
+      ],
+      [
+        {
+          "t": "ū pó-pì koh hó tshit-thô",
+          "lineCls": "lyric-tailo-line text-blue-600 font-sans font-medium text-sm sm:text-base tracking-wider pl-6 sm:pl-7 -mt-0.5 mb-2.5 flex items-center gap-1.5",
+          "cls": "inline-block text-blue-600 font-sans font-medium"
+        }
+      ],
+      [
+        {
+          "type": "space"
+        }
+      ],
+      [
+        {
+          "t": "<span class=\"text-emerald-500 font-bold mr-1.5 select-none\">•</span>人說打拚要趁著青春 ",
+          "cls": "font-serif text-slate-800 font-medium inline-flex items-center"
+        },
+        {
+          "t": "[人講拍拚 著趁青春]",
+          "cls": "font-serif font-bold text-rose-600 bg-rose-50 border border-rose-300 px-2 py-0.5 rounded shadow-2xs mx-1 inline-block"
+        }
+      ],
+      [
+        {
+          "t": "lâng kóng phah-piànn  tio̍h thàn tshing-tshun",
+          "lineCls": "lyric-tailo-line text-blue-600 font-sans font-medium text-sm sm:text-base tracking-wider pl-6 sm:pl-7 -mt-0.5 mb-2.5 flex items-center gap-1.5",
+          "cls": "inline-block text-blue-600 font-sans font-medium"
+        }
+      ],
+      [
+        {
+          "t": "<span class=\"text-emerald-500 font-bold mr-1.5 select-none\">•</span>啊如果想出去玩，就要趁現在 ",
+          "cls": "font-serif text-slate-800 font-medium inline-flex items-center"
+        },
+        {
+          "t": "[啊若想欲𨑨迌 著趁這陣]",
+          "cls": "font-serif font-bold text-rose-600 bg-rose-50 border border-rose-300 px-2 py-0.5 rounded shadow-2xs mx-1 inline-block"
+        }
+      ],
+      [
+        {
+          "t": "iah nā siūnn-beh tshit-thô  tio̍h thàn tsit-tsūn",
+          "lineCls": "lyric-tailo-line text-blue-600 font-sans font-medium text-sm sm:text-base tracking-wider pl-6 sm:pl-7 -mt-0.5 mb-2.5 flex items-center gap-1.5",
+          "cls": "inline-block text-blue-600 font-sans font-medium"
+        }
+      ],
+      [
+        {
+          "t": "<span class=\"text-emerald-500 font-bold mr-1.5 select-none\">•</span>大家結伴一起來遊臺灣 ",
+          "cls": "font-serif text-slate-800 font-medium inline-flex items-center"
+        },
+        {
+          "t": "[逐家鬥陣來遊臺灣]",
+          "cls": "font-serif font-bold text-rose-600 bg-rose-50 border border-rose-300 px-2 py-0.5 rounded shadow-2xs mx-1 inline-block"
+        }
+      ],
+      [
+        {
+          "t": "ta̍k-ke tàu-tīn lâi iû Tâi-uân",
+          "lineCls": "lyric-tailo-line text-blue-600 font-sans font-medium text-sm sm:text-base tracking-wider pl-6 sm:pl-7 -mt-0.5 mb-2.5 flex items-center gap-1.5",
+          "cls": "inline-block text-blue-600 font-sans font-medium"
+        }
+      ],
+      [
+        {
+          "t": "<span class=\"text-emerald-500 font-bold mr-1.5 select-none\">•</span>簡直就像皇帝在出巡一樣風光 ",
+          "cls": "font-serif text-slate-800 font-medium inline-flex items-center"
+        },
+        {
+          "t": "[袂輸若皇帝咧出巡]",
+          "cls": "font-serif font-bold text-rose-600 bg-rose-50 border border-rose-300 px-2 py-0.5 rounded shadow-2xs mx-1 inline-block"
+        }
+      ],
+      [
+        {
+          "t": "buē-su ná hông-tè leh tshut-sûn",
+          "lineCls": "lyric-tailo-line text-blue-600 font-sans font-medium text-sm sm:text-base tracking-wider pl-6 sm:pl-7 -mt-0.5 mb-2.5 flex items-center gap-1.5",
+          "cls": "inline-block text-blue-600 font-sans font-medium"
+        }
+      ]
+    ],
+    "vocab": [
+      {
+        "term": "大員",
+        "chars": [
+          {
+            "c": "大",
+            "z": "ㄉㄚˋ"
+          },
+          {
+            "c": "員",
+            "z": "ㄩㄢˊ"
+          }
+        ],
+        "meaning": "台語（Tāi-uân），臺灣的古稱。源自荷蘭時期臺南安平一帶原住民語音譯「Tayouan」，後演變為「臺灣」之名。"
+      },
+      {
+        "term": "上媠",
+        "chars": [
+          {
+            "c": "上",
+            "z": "ㄕㄤˋ"
+          },
+          {
+            "c": "媠",
+            "z": "ㄙㄨㄟˇ"
+          }
+        ],
+        "meaning": "台語（siōng suí），最美麗、最好看。「上」表「最」，「媠」即漂亮、美麗。"
+      },
+      {
+        "term": "無相仝",
+        "chars": [
+          {
+            "c": "無",
+            "z": "ㄨˊ"
+          },
+          {
+            "c": "相",
+            "z": "ㄒㄧㄤ"
+          },
+          {
+            "c": "仝",
+            "z": "ㄊㄨㄥˊ"
+          }
+        ],
+        "meaning": "台語（bô sio-kâng；鹿港腔唸 bô sann-sâng），不一樣、不相同。歌詞巧妙展現各地台語腔口的豐富差異。"
+      },
+      {
+        "term": "攢",
+        "chars": [
+          {
+            "c": "攢",
+            "z": "ㄘㄨㄢˊ"
+          }
+        ],
+        "meaning": "台語（tshuân），準備、備妥、張羅。如：「各地名產我攏有攢」意指各地名產我都準備齊全了。"
+      },
+      {
+        "term": "踅老街",
+        "chars": [
+          {
+            "c": "踅",
+            "z": "ㄒㄩㄝˊ"
+          },
+          {
+            "c": "老",
+            "z": "ㄌㄠˇ"
+          },
+          {
+            "c": "街",
+            "z": "ㄐㄧㄝ"
+          }
+        ],
+        "meaning": "台語（se̍h lāu-ke），逛老街。「踅」有繞行、閒逛、漫步之意。"
+      },
+      {
+        "term": "正港",
+        "chars": [
+          {
+            "c": "正",
+            "z": "ㄓㄥˋ"
+          },
+          {
+            "c": "港",
+            "z": "ㄍㄤˇ"
+          }
+        ],
+        "meaning": "台語（tsiànn-káng），道地、正宗、貨真價實。如：「正港的滋味是有夠濟」。"
+      },
+      {
+        "term": "摻芫荽",
+        "chars": [
+          {
+            "c": "摻",
+            "z": "ㄘㄢ"
+          },
+          {
+            "c": "芫",
+            "z": "ㄩㄢˊ"
+          },
+          {
+            "c": "荽",
+            "z": "ㄙㄨㄟ"
+          }
+        ],
+        "meaning": "台語（tsham iân-sui），加入香菜。「摻」為混合、加入，「芫荽」即臺灣小吃常見配料「香菜」。"
+      },
+      {
+        "term": "潤餅𩛩",
+        "chars": [
+          {
+            "c": "潤",
+            "z": "ㄖㄨㄣˋ"
+          },
+          {
+            "c": "餅",
+            "z": "ㄅㄧㄥˇ"
+          },
+          {
+            "c": "𩛩",
+            "z": "ㄎㄠˋ"
+          }
+        ],
+        "meaning": "台語（jūn-piánn-kauh），潤餅捲。以薄麵皮包裹高麗菜、豆芽、花生粉、肉絲等餡料捲成筒狀的傳統小吃。"
+      },
+      {
+        "term": "虎咬豬",
+        "chars": [
+          {
+            "c": "虎",
+            "z": "ㄏㄨˇ"
+          },
+          {
+            "c": "咬",
+            "z": "ㄧㄠˇ"
+          },
+          {
+            "c": "豬",
+            "z": "ㄓㄨ"
+          }
+        ],
+        "meaning": "台語（hóo-kā-ti），即「刈包（割包）」。因麵皮對折張開宛如虎口咬住五花肉而得名，寓意咬走厄運、福氣滿滿。"
+      },
+      {
+        "term": "煠番麥",
+        "chars": [
+          {
+            "c": "煠",
+            "z": "ㄓㄚˊ"
+          },
+          {
+            "c": "番",
+            "z": "ㄈㄢ"
+          },
+          {
+            "c": "麥",
+            "z": "ㄇㄞˋ"
+          }
+        ],
+        "meaning": "台語（sa̍h huan-be̍h），水煮玉米。「煠」為水煮、汆燙，「番麥」即玉米。"
+      },
+      {
+        "term": "鼎邊趖",
+        "chars": [
+          {
+            "c": "鼎",
+            "z": "ㄉㄧㄥˇ"
+          },
+          {
+            "c": "邊",
+            "z": "ㄅㄧㄢ"
+          },
+          {
+            "c": "趖",
+            "z": "ㄙㄨㄛ"
+          }
+        ],
+        "meaning": "台語（tiánn-pinn-sô），基隆廟口等地知名傳統小吃。將米漿沿大鍋（鼎）內壁淋下成片滑落湯中，搭配豐富配料熬煮而成。"
+      },
+      {
+        "term": "算會和",
+        "chars": [
+          {
+            "c": "算",
+            "z": "ㄙㄨㄢˋ"
+          },
+          {
+            "c": "會",
+            "z": "ㄏㄨㄟˋ"
+          },
+          {
+            "c": "和",
+            "z": "ㄏㄜˊ"
+          }
+        ],
+        "meaning": "台語（sǹg ē-hô），划算、值得、合算。「有食有掠算會和」形容夜市有得吃又有得拿，超值又盡興。"
+      },
+      {
+        "term": "𨑨迌",
+        "chars": [
+          {
+            "c": "𨑨",
+            "z": "ㄔˋ"
+          },
+          {
+            "c": "迌",
+            "z": "ㄊㄠˊ"
+          }
+        ],
+        "meaning": "台語（tshit-thô），遊玩、玩樂。如：「有保庇閣好𨑨迌」、「想欲𨑨迌著趁這陣」。"
+      },
+      {
+        "term": "袂輸",
+        "chars": [
+          {
+            "c": "袂",
+            "z": "ㄇㄟˋ"
+          },
+          {
+            "c": "輸",
+            "z": "ㄕㄨ"
+          }
+        ],
+        "meaning": "台語（buē-su），不亞於、宛如、簡直就像。「袂輸若皇帝咧出巡」形容結伴暢遊臺灣，氣派痛快得彷彿皇帝出巡一般。"
+      }
+    ],
+    "reading": {
+      "title": "《嘉慶君遊臺灣》片尾曲——從十座港口、八大腔口到夜市小吃的島嶼嘉年華",
+      "sections": [
+        {
+          "subtitle": "🎭【創作背景】歌仔戲天王 × 金曲歌后 跨界唱遊寶島",
+          "content": "〈遊臺灣〉是 2022 年台視六十週年大戲《陳亞蘭歌仔戲－嘉慶君遊臺灣》片尾曲，由擅長描寫土地文化與語言巧思的作詞人武雄填詞，張三與曹雅雯聯手譜曲，並由曹雅雯與陳亞蘭合唱。作品巧妙結合傳統歌仔戲身段韻味與現代輕快節奏，呼應劇中「嘉慶君微服出巡」的傳說，邀請現代人也像皇帝出巡般暢快走讀臺灣。"
+        },
+        {
+          "subtitle": "🗺️【地誌彩蛋】十座港口地名 × 全臺各地台語腔口大集合",
+          "content": "歌曲前段一口氣串聯了臺灣十個帶「港」字的地名——屏東東港、臺南西港、臺北南港、雲林北港、嘉義新港、高雄彌陀舊港、臺中中港以及高雄大港與小港，帶出各地海產、肉圓與媽祖宮廟信仰。\n\n中段更藏有令語言學迷拍案叫絕的「臺灣各地台語腔口彩蛋」：光是問一句「你是誰」，臺北人唸 siáng、雲林人唸 siâng、彰化人唸 tsiâ、古早人唸 suî；此外還收錄了宜蘭偏泉腔的「食飯配滷卵（puínn / nuí）」、金門腔「查埔查某（tsa-pio tsa-bió）」、澎湖腔「啊你咧乜代（lú / bín-tāi）」以及鹿港獨有的泉州老腔「無相仝（bô sann-sâng）」，生動體現「臺灣最美的風景是人，南腔北調都迷人」。"
+        },
+        {
+          "subtitle": "🍜【美食地圖】30 秒 111 字超狂快嘴 Rap！唱遍夜市與廟口古早味",
+          "content": "歌曲後半段最大亮點，就是曹雅雯與陳亞蘭挑戰高難度快嘴 Rap，一口氣數出超過二十道臺灣經典夜市與廟口美食：從世界聞名的珍珠奶茶與雞排，到芋粿、甜粿、菜頭粿、桶仔雞、當歸鴨、擔仔麵、蚵仔麵線摻芫荽、潤餅𩛩、虎咬豬、麻油雞、烘番薯、煠番麥、鹽酥雞配冬瓜茶、豬血粿、燒酒螺、臭豆腐配冰豆花、紅燒鰻、白菜滷、燒酒蝦、羊肉爐、蚵仔煎、鼎邊趖、米粉炒與筒仔米糕，聽完讓人食指大動，忍不住想立刻出發「遊臺灣」！"
+        }
+      ]
+    }
+  },
+  {
     "id": "taiwan-heartbeat",
     "title": "台灣的心跳聲",
     "artist": "蔡依林 (Rap: 寇家瑞)",
@@ -8,8 +1253,8 @@
     "year": "2010-04",
     "album": "2010上海世博會台灣館主題曲",
     "tag": "土地脈動・文化縮影",
-    "order": "第一曲",
-    "sheet": "學習單 第一回",
+    "order": "第二曲",
+    "sheet": "學習單 第二回",
     "audio": "media/taiwan-heartbeat.mp3",
     "video": "media/taiwan-heartbeat.mp4",
     "bgGradient": "from-emerald-500 via-teal-600 to-cyan-700",
@@ -449,8 +1694,8 @@
     "year": "2013-08",
     "album": "桃園國際機場第一航廈主題曲",
     "tag": "國門之歌・旅人行囊",
-    "order": "第二曲",
-    "sheet": "學習單 第二回",
+    "order": "第三曲",
+    "sheet": "學習單 第三回",
     "audio": "media/on-the-road.mp3",
     "video": "media/on-the-road.mp4",
     "bgGradient": "from-sky-500 via-blue-600 to-indigo-700",
@@ -979,8 +2224,8 @@
     "year": "2009-10",
     "album": "海上的人 專輯",
     "tag": "時代之聲・溫柔守護",
-    "order": "第三曲",
-    "sheet": "學習單 第三回",
+    "order": "第四曲",
+    "sheet": "學習單 第四回",
     "audio": "media/goodnight-taiwan.mp3",
     "video": "media/goodnight-taiwan.mp4",
     "bgGradient": "from-amber-600 via-orange-600 to-rose-700",
