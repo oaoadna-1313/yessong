@@ -1371,7 +1371,7 @@ ${{emotion}}
         {{ id: 2, title: "台北調", artist: "南西樂團", student: "worksheet-taipei-tune-student.pdf", teacher: "worksheet-taipei-tune-teacher.pdf" }},
         {{ id: 3, title: "台北的天空", artist: "王芷蕾", student: "worksheet-taipei-sky-student.pdf", teacher: "worksheet-taipei-sky-teacher.pdf" }},
         {{ id: 4, title: "台北直直撞", artist: "李英宏", student: "worksheet-taipei-crash-student.pdf", teacher: "worksheet-taipei-crash-teacher.pdf" }},
-        {{ id: 5, title: "台北人", artist: "黃品源", student: "worksheet-taipei-person-student.pdf", teacher: "worksheet-taipei-person-teacher.pdf" }}
+        {{ id: 5, title: "台北人", artist: "阿超", student: "worksheet-taipei-person-student.pdf", teacher: "worksheet-taipei-person-teacher.pdf" }}
       ]
     }};
 
